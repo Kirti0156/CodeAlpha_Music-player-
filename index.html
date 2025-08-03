@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="player">
+    <h2 id="title">Humsafar</h2>
+    <h4 id="artist">Sachet Tandon</h4>
+    <audio id="audio" src="music/Humsafar.mp3"></audio>
+
+
+
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="next">⏭</button>
+    </div>
+
+    <input type="range" id="progress" value="0" />
+
+    <div class="volume">
+      🔊
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="1" />
+    </div>
+
+    <div class="playlist">
+      <h3>Playlist</h3>
+      <ul>
+        <li onclick="loadSong(0)">Humsafar</li>
+        <li onclick="loadSong(1)">Saiyaara</li>
+        <li onclick="loadSong(2)">Tum Ho Toh</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
